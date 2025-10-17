@@ -1,0 +1,195 @@
+/*Estilos base*/
+body 
+{
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #c5fcf7;
+  color: #222;
+}
+
+/*Estructura de pantallas*/
+.pantalla 
+{
+  display: none;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.pantalla.activa {
+  display: flex;
+}
+
+.contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/*Botones*/
+button {
+  background-color: #5b067c;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:hover {
+  background-color: #6319eb;
+}
+
+button.sec 
+{
+  background-color: #3c428f;
+}
+
+/*Información*/
+.info 
+{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+/*Imágenes*/
+#contenedor-imagenes {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 300px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  border: 0.5px solid #333;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.image-wrapper img:hover 
+{
+  transform: scale(1.05);
+}
+
+.badge 
+{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/*Mensajes*/
+#mensaje 
+{
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/*Pantalla de carga*/
+.pantalla-cargando {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(7, 7, 7, 0.8);
+  color: rgb(245, 223, 223);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  animation: fadeIn 0.3s ease;
+  z-index: 999;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.contenedor {
+  max-width: 1300px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.barra_superior {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2em;
+  margin-bottom: 15px;
+}
+
+.contenedor_imagenes {
+  display: flex;
+  justify-content: center;
+  background-color: aquamarine;
+ 
+  gap: 20px; /* Espacio entre ellas */
+}
+
+.image-box {
+  position: relative;
+  border: 15px;
+  
+  margin: 15px;
+}
+
+.image-box img {
+  max-width: 600px;
+  border-radius: 10px;
+ 
+}
+
+/* Circulos verdes */
+.marks {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* para no bloquear clics */
+}
+
+.mark {
+  position: absolute;
+  border: 5px solid rgb(66, 182, 3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 1.4em;
+  font-weight: bold;
+}

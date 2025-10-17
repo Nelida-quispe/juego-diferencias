@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego de las Diferencias</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!---PANTALLA DE BIENVENIDA--->
+  <section id="pantalla-bienvenida" class="pantalla activa">
+    <div class="contenido">
+      <h1>Encuentra las Diferencias</h1>
+      <p>¡Bienvedido al juego!</p>
+      <button id="btn-comenzar">Comenzar Juego</button>
+    </div>
+  </section>
+
+  <!---PANTALLA DE JUEGO--->
+  <section id="pantalla-juego" class="pantalla">
+    <div class="contenido">
+      <h2 id="titulo-nivel">Nivel 1</h2>
+      <p>Identifica el logo correcto</p>
+      <div class="info">
+        <p>Vidas: <span id="vidas">3</span></p>
+        <p>Tiempo: <span id="tiempo">30</span>s</p>
+      </div>
+      <!-- Para insertar imágenes level 1-3 -->
+      <div id="contenedor-imagenes"></div>
+
+      <p id="mensaje"></p>
+
+      <div class="controles">
+        <button id="btn-reintentar" class="sec">Reintentar nivel</button>
+        <button id="btn-salir" class="sec">Salir al inicio</button>
+      </div>
+    </div>
+  </section>
+  <!---PANTALLA FINAL--->
+  <section id="pantalla-final" class="pantalla">
+    <div class="contenido">
+      <h2 id="mensaje-final">¡Felicidades! Concluiste el juego con exito</h2>
+      <button id="btn-reiniciar">Jugar de nuevo</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
